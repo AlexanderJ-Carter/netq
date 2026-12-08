@@ -1,7 +1,7 @@
 {
   "name": "@alexanderjcarter/netq",
   "version": "1.1.0",
-  "description": "netq\uff1a\u9762\u5411\u5f00\u53d1/\u8fd0\u7ef4/\u666e\u901a\u7528\u6237\u7684\u8f7b\u91cf\u4ea4\u4e92\u5f0f\u7f51\u7edc\u6392\u67e5 CLI\uff08TLS / DNS \u5bf9\u6bd4 / Watch / \u5065\u5eb7\u5206\uff09",
+  "description": "netq：面向开发/运维/普通用户的轻量交互式网络排查 CLI（TLS / DNS 对比 / Watch / 健康分）",
   "license": "MIT",
   "author": "AlexanderJ-Carter <121274570+AlexanderJ-Carter@users.noreply.github.com>",
   "type": "commonjs",
@@ -57,13 +57,13 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "eslint": "^10.14.0",
+    "eslint": "^10.16.0",
     "globals": "^17.14.0",
     "jest": "^30.5.2",
-    "prettier": "^3.9.10"
+    "prettier": "^3.10.2"
   },
   "dependencies": {
-    "@inquirer/prompts": "^8.7.5",
+    "@inquirer/prompts": "^8.8.0",
     "chalk": "^4.1.2",
     "cli-table3": "^0.6.5",
     "ora": "^10.0.0"
@@ -71,6 +71,7 @@
   "overrides": {
     "@babel/core": "7.29.6",
     "brace-expansion": "5.0.12",
-    "js-yaml": "^4.1.1"
+    "js-yaml": "^4.1.1",
+    "cross-spawn": "^7.1.0"
   }
 }
